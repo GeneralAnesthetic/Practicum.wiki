@@ -7,10 +7,10 @@ During this analysis, a Sklearn Pipeline was employed to decipher which model wo
 
 Multi-layer perceptrons (MLP) is a ‘feed-forward’ neural network. It uses linear regressions to compute weighted sums from input features influencing a main target. Similarly, MLP will weigh the input features against ‘hidden’ targets, or intermediary nodes/units. Next, weighted sums are calculated between these hidden units and the main target. And, more ‘layers’ of hidden units can be added to refine the decision boundary.  Finally, the weighted results, or coefficients, are subjected to a non-linear model (often rectifying nonlinearity, or ‘relu’, and tangens hyperbolicus, or ‘tanh’) that derives the segments of the classification boundary. ‘Relu’ discounts values below zero and ‘tanh’ pulls coefficients towards either ‘-1’, for low values, and ‘+1’, for the higher values. MLP is capable of producing accurate decision boundaries for classification and its hidden layers can accommodate large and small datasets by adjusting the number of hidden units and layers (Muller & Guido, 2016).  
 
-![](https://ibb.co/KFQYc5C)
+https://ibb.co/KFQYc5C
 
 Multilayer Perceptron (Bento, 2021 Sept 21st, towardsdatascience.com)
 
 MLP received the highest F1 and Accuracy Score (83%). And the highest AUC Accuracy:
 
-![](https://ibb.co/QnwwfZj)
+https://ibb.co/QnwwfZj
